@@ -144,11 +144,11 @@ int main(void)
 			if(w>=2)
 			{
 				w=0;
-				HAL_GPIO_WritePin(GPIOA,GPIO_PIN_13,GPIO_PIN_SET);
+				HAL_GPIO_WritePin(GPIOC,GPIO_PIN_13,GPIO_PIN_SET);
 				presstime2=0;
 			}
 		  static uint32_t c=0;
-			if((HAL_GetTick()-c)>=200)
+			if((HAL_GetTick()-c)>=100)
 			{
 			  c=HAL_GetTick();
 				HAL_GPIO_TogglePin(GPIOC,GPIO_PIN_13);
