@@ -102,7 +102,6 @@ int main(void)
 		HAL_ADC_PollForConversion(&hadc1,10);
 		raw=HAL_ADC_GetValue(&hadc1);
 		float volt=raw*3.3f/4095.0f;
-		
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
